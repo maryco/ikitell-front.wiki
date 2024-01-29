@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td><img src="https://github.com/maryco/ikitell-front/assets/4288722/7568e7b6-5a7e-4c19-9eab-f92db19a68bb" alt="Arc" width="480" /></td>
+<td width="480px"><img src="https://github.com/maryco/ikitell-front/assets/4288722/7568e7b6-5a7e-4c19-9eab-f92db19a68bb" alt="Arc" width="480" /></td>
 <td>
 <pre lang="typescript">
 const makePathArc = (arcAngle: number): string => {

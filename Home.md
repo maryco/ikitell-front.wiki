@@ -2,9 +2,11 @@
 
 <table>
 <tr>
-<td width="480px"><img src="https://github.com/maryco/ikitell-front/assets/4288722/7568e7b6-5a7e-4c19-9eab-f92db19a68bb" alt="Arc" width="480" /></td>
+<td width="480"><img src="https://github.com/maryco/ikitell-front/assets/4288722/7568e7b6-5a7e-4c19-9eab-f92db19a68bb" alt="Arc" width="480" /></td>
 <td>
-<pre lang="typescript">
+<details>
+<summary>Sample code</summary>
+<pre lang="typescript" style="white-space: -moz-pre-wrap;">
 const makePathArc = (arcAngle: number): string => {
   const radian = (arcAngle * Math.PI) / 180
   const startX = centerX + Math.cos(radian) * pieRadius
@@ -20,6 +22,7 @@ const makePathArc = (arcAngle: number): string => {
   return `M ${startX} ${startY} A ${pieRadius} ${pieRadius} 0 ${applyLargeArc} 1 ${endX} ${endY}`
 }
 </pre>
+</details>
 </td>
 </tr>
 </table>
